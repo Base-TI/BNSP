@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "nama": "acascawasc",
+        "email": "ascaasc@acasca.ac.id",
+        "no_hp": "1235689",
+        "semester": 8,
+        "ipk": 3.4,
+        "jenis_beasiswa": "akademik",
+        "nama_berkas": "berkas_20260704_060759_bda9f1e7.pdf",
+        "status_ajuan": "Belum Diverifikasi",
+        "tanggal_daftar": "2026-07-04 06:07:59"
+    },
+    {
+        "id": 2,
+        "nama": "vasvacas",
+        "email": "sasvawawva@gmail.com",
+        "no_hp": "1234568798",
+        "semester": 3,
+        "ipk": 3,
+        "jenis_beasiswa": "non_akademik",
+        "nama_berkas": "berkas_20260704_084816_0e732234.pdf",
+        "status_ajuan": "Belum Diverifikasi",
+        "tanggal_daftar": "2026-07-04 08:48:16"
+    }
+]
